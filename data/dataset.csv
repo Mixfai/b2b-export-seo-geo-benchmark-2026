@@ -1,0 +1,131 @@
+domain_id,vertical,region,audited_at,fetch_status_class,http_status,ttfb_ms,robots_txt_present,oai_searchbot,gptbot,perplexitybot,sitemap_status,canonical_status,raw_word_count,thin_initial_html,js_shell_risk,hreflang_present,jsonld_blocks_valid,jsonld_blocks_invalid,has_supported_schema,has_deprecated_faq_or_howto_schema,internal_crawlable_links,js_only_links
+4042c32d2a39d3de,Electronic Components & PCB/EMS,CN-export,2026-12-09T08:17:22.294Z,ok,200,806,true,allowed,allowed,allowed,valid_xml,self,1685,false,false,true,1,0,true,true,93,1
+81b10c535b185176,Electronic Components & PCB/EMS,CN-export,2026-12-09T08:17:22.314Z,ok,200,1052,true,allowed,allowed,allowed,not_found,missing,2499,false,false,false,0,0,false,false,235,46
+0c65db75bfdbe639,Electronic Components & PCB/EMS,CN-export,2026-12-09T08:17:22.315Z,ok,200,537,true,partial_disallow,partial_disallow,partial_disallow,valid_xml,self,463,false,false,true,0,0,false,false,155,2
+16976f8bdeab2ba8,Electronic Components & PCB/EMS,CN-export,2026-12-09T08:17:25.144Z,ok,200,1220,true,partial_disallow,partial_disallow,partial_disallow,valid_xml,self,1972,false,false,true,2,0,true,false,205,16
+04dd8742292b2c98,Electronic Components & PCB/EMS,CN-export,2026-12-09T08:17:25.620Z,ok,200,424,true,partial_disallow,partial_disallow,partial_disallow,valid_xml,self,1205,false,false,true,2,0,true,false,130,10
+507a1c22d02dd4cd,Electronic Components & PCB/EMS,CN-export,2026-12-09T08:17:27.182Z,ok,200,933,true,partial_disallow,partial_disallow,partial_disallow,valid_xml,self,2323,false,false,false,0,0,false,false,309,73
+93eec25a73d088d2,Electronic Components & PCB/EMS,CN-export,2026-12-09T08:17:28.858Z,ok,200,555,true,partial_disallow,partial_disallow,partial_disallow,valid_xml,self,1822,false,false,false,1,0,true,false,239,4
+56917a50f67303fe,Electronic Components & PCB/EMS,CN-export,2026-12-09T08:17:30.672Z,ok,200,4552,true,partial_disallow,partial_disallow,partial_disallow,valid_xml,self,4757,false,false,false,0,0,false,false,250,13
+33f31e3fdcebf81b,Electronic Components & PCB/EMS,CN-export,2026-12-09T08:17:31.745Z,ok,200,530,true,allowed,allowed,allowed,valid_xml,self,3077,false,false,false,2,0,true,true,287,22
+9582bc39e71c825e,Electronic Components & PCB/EMS,CN-export,2026-12-09T08:17:34.335Z,ok,200,1200,true,allowed,allowed,allowed,valid_xml,self,5343,false,false,true,1,0,true,false,1685,0
+3322e320c076fcea,Electronic Components & PCB/EMS,CN-export,2026-12-09T08:17:34.892Z,ok,200,248,true,allowed,allowed,allowed,valid_xml,missing,755,false,false,false,0,0,false,false,174,5
+9094f0ba8ee6a9d7,Electronic Components & PCB/EMS,CN-export,2026-12-09T08:17:36.779Z,ok,200,1409,true,partial_disallow,partial_disallow,partial_disallow,valid_xml,self,1591,false,false,true,1,0,true,false,233,11
+e5b283e074e2f014,Electronic Components & PCB/EMS,CN-export,2026-12-09T08:17:38.313Z,ok,200,278,true,allowed,allowed,allowed,valid_xml,different_path,1701,false,false,false,0,0,false,false,252,2
+b52b670ee03b02f1,Electronic Components & PCB/EMS,CN-export,2026-12-09T08:17:38.853Z,ok,200,2231,true,allowed,partial_disallow,allowed,valid_xml,self,1019,false,false,false,1,0,true,false,278,15
+dcd8f38cd02307c5,Electronic Components & PCB/EMS,CN-export,2026-12-09T08:17:41.151Z,ok,200,101,false,,,,not_found,missing,1,true,false,false,0,0,false,false,0,0
+9f15fc7da9310b7f,Electronic Components & PCB/EMS,CN-export,2026-12-09T08:17:42.485Z,ok,200,120,true,allowed,allowed,allowed,non_xml_or_error,self,45,true,false,false,0,0,false,false,9,1
+fd983b75164d79ce,Electronic Components & PCB/EMS,CN-export,2026-12-09T08:17:43.033Z,ok,200,63,true,partial_disallow,partial_disallow,partial_disallow,network_error,missing,250,false,false,false,0,0,false,false,50,6
+90a6ebfb20848310,Electronic Components & PCB/EMS,CN-export,2026-12-09T08:17:44.341Z,ok,200,1004,true,partial_disallow,partial_disallow,partial_disallow,valid_xml,self,922,false,false,false,1,0,true,false,62,0
+623ffc5c54995932,Electronic Components & PCB/EMS,Global-ref,2026-12-09T08:17:44.635Z,http_4xx,403,152,true,allowed,allowed,allowed,non_xml_or_error,,,,,,,,,,,
+0db5fcb68d181364,Electronic Components & PCB/EMS,Global-ref,2026-12-09T08:17:45.093Z,timeout,,12002,false,,,,timeout,,,,,,,,,,,
+4d679a1496cf7282,Electronic Components & PCB/EMS,Global-ref,2026-12-09T08:17:47.452Z,ok,200,1530,true,allowed,allowed,allowed,valid_xml,self,1185,false,false,false,1,0,true,false,220,2
+3b59e3ae797a4c46,Electronic Components & PCB/EMS,Global-ref,2026-12-09T08:17:48.754Z,ok,200,1256,true,partial_disallow,partial_disallow,partial_disallow,valid_xml,self,861,false,false,true,1,0,true,true,195,2
+f0cb7a631dab4101,Electronic Components & PCB/EMS,Global-ref,2026-12-09T08:17:51.295Z,ok,200,2104,false,,,,not_found,different_path,852,false,false,true,0,0,false,false,223,2
+8c5533c1c8ddcbea,Electronic Components & PCB/EMS,Global-ref,2026-12-09T08:17:53.005Z,ok,200,1676,true,allowed,partial_disallow,allowed,valid_xml,self,2908,false,false,true,1,0,false,false,435,42
+4313b90ce1ffad7f,Electronic Components & PCB/EMS,Global-ref,2026-12-09T08:17:56.498Z,timeout,,12002,false,,,,timeout,,,,,,,,,,,
+8a4f6db219e9248c,Electronic Components & PCB/EMS,Global-ref,2026-12-09T08:17:56.884Z,http_4xx,403,713,false,,,,non_xml_or_error,,,,,,,,,,,
+d0e3a8965908c7df,Industrial Machinery & CNC,Global-ref,2026-12-09T08:18:00.258Z,ok,200,1476,true,partial_disallow,partial_disallow,partial_disallow,valid_xml,self,1404,false,false,true,3,0,true,false,104,2
+93aa8bbd4f9565cb,Industrial Machinery & CNC,Global-ref,2026-12-09T08:18:03.927Z,ok,200,524,true,partial_disallow,partial_disallow,partial_disallow,valid_xml,self,2547,false,false,true,0,0,false,false,180,6
+ff7d4c6d8d796fa7,Industrial Machinery & CNC,CN-export,2026-12-09T08:18:07.517Z,ok,200,880,true,allowed,allowed,allowed,valid_xml,self,4009,false,false,true,1,0,true,false,348,0
+bb0184fb77de498d,Industrial Machinery & CNC,CN-export,2026-12-09T08:18:10.161Z,ok,200,408,true,partial_disallow,partial_disallow,partial_disallow,valid_xml,missing,780,false,false,false,0,0,false,false,189,58
+677525f4b532d35b,Industrial Machinery & CNC,CN-export,2026-12-09T08:18:15.056Z,ok,200,461,true,allowed,allowed,allowed,not_found,missing,364,false,false,false,0,0,false,false,61,3
+8598ab506fe32405,Industrial Machinery & CNC,CN-export,2026-12-09T08:18:18.300Z,network_error,,83,false,,,,network_error,,,,,,,,,,,
+4d8e0547d33b2221,Industrial Machinery & CNC,CN-export,2026-12-09T08:18:18.747Z,http_4xx,404,1346,true,partial_disallow,partial_disallow,partial_disallow,valid_xml,,,,,,,,,,,
+df3238b02ba7fd86,Industrial Machinery & CNC,CN-export,2026-12-09T08:18:19.810Z,ok,200,347,true,partial_disallow,partial_disallow,partial_disallow,valid_xml,self,1278,false,false,false,0,0,false,false,226,18
+3295a65ffcf24ecd,Industrial Machinery & CNC,CN-export,2026-12-09T08:18:21.859Z,ok,200,1054,true,partial_disallow,partial_disallow,partial_disallow,valid_xml,missing,676,false,false,true,1,0,true,false,11,6
+a5938ba83743ea72,Industrial Machinery & CNC,CN-export,2026-12-09T08:18:22.134Z,ok,200,1043,true,partial_disallow,partial_disallow,partial_disallow,valid_xml,self,685,false,false,true,0,0,false,false,128,2
+0a6892d8e58d85a2,Industrial Machinery & CNC,CN-export,2026-12-09T08:18:25.381Z,ok,200,2635,true,partial_disallow,partial_disallow,partial_disallow,valid_xml,self,2657,false,false,true,2,0,true,false,177,11
+1acff5f7c3b10b9a,Industrial Machinery & CNC,CN-export,2026-12-09T08:18:26.067Z,ok,200,1922,true,partial_disallow,partial_disallow,partial_disallow,valid_xml,self,3015,false,false,false,3,0,true,false,228,22
+ab9a5562ddb43698,Industrial Machinery & CNC,CN-export,2026-12-09T08:18:29.703Z,ok,200,434,true,partial_disallow,partial_disallow,partial_disallow,valid_xml,self,1220,false,false,true,2,0,true,false,92,3
+88495ed882b9cc50,Industrial Machinery & CNC,CN-export,2026-12-09T08:18:30.971Z,network_error,,674,false,,,,network_error,,,,,,,,,,,
+db5b65bc15fbf610,Industrial Machinery & CNC,CN-export,2026-12-09T08:18:31.124Z,ok,200,646,true,partial_disallow,partial_disallow,partial_disallow,valid_xml,self,1596,false,false,false,3,0,true,false,142,12
+6508ca291ffedbdb,Industrial Machinery & CNC,CN-export,2026-12-09T08:18:32.646Z,network_error,,3676,false,,,,network_error,,,,,,,,,,,
+7b69a3ec8a53f36c,Industrial Machinery & CNC,CN-export,2026-12-09T08:18:34.166Z,ok,200,316,true,partial_disallow,partial_disallow,partial_disallow,non_xml_or_error,missing,4,true,true,false,0,0,false,false,0,0
+193fb8881cc6fcea,Industrial Machinery & CNC,CN-export,2026-12-09T08:18:34.735Z,network_error,,10500,false,,,,timeout,,,,,,,,,,,
+12aa791bf60303ab,Industrial Machinery & CNC,Global-ref,2026-12-09T08:18:35.943Z,ok,200,604,true,partial_disallow,partial_disallow,partial_disallow,valid_xml,self,2235,false,false,false,1,0,true,false,216,6
+84a2fd17630d0f09,Industrial Machinery & CNC,Global-ref,2026-12-09T08:18:38.912Z,ok,200,522,true,allowed,allowed,allowed,valid_xml,self,12721,false,false,true,2,0,true,false,372,22
+e8cbc7920be43bd2,Industrial Machinery & CNC,Global-ref,2026-12-09T08:18:42.041Z,http_4xx,403,364,true,allowed,allowed,allowed,non_xml_or_error,,,,,,,,,,,
+320ffc15f3c6b8d4,Industrial Machinery & CNC,Global-ref,2026-12-09T08:18:45.793Z,ok,200,518,false,,,,non_xml_or_error,different_path,1118,false,false,false,2,0,true,false,63,1
+37a0dbc908bf0c57,Industrial Machinery & CNC,Global-ref,2026-12-09T08:18:47.533Z,ok,200,280,true,allowed,allowed,allowed,valid_xml,self,1243,false,false,true,0,0,false,false,251,7
+cefab6ea31c1635f,Industrial Machinery & CNC,Global-ref,2026-12-09T08:18:52.259Z,ok,200,347,false,,,,not_found,self,1293,false,false,false,0,0,false,false,198,4
+6b201b3bd4da6be8,Industrial Machinery & CNC,Global-ref,2026-12-09T08:18:52.487Z,ok,200,1207,false,,,,not_found,missing,631,false,false,false,0,0,false,false,49,7
+e9d63f7fa8b1457e,Industrial Machinery & CNC,Global-ref,2026-12-09T08:18:56.652Z,http_4xx,403,213,true,partial_disallow,blocked_root,blocked_root,non_xml_or_error,,,,,,,,,,,
+c1282bb9988f05a3,Building Materials & Architectural Glass,CN-export,2026-12-09T08:18:56.654Z,ok,200,57,true,allowed,allowed,allowed,valid_xml,missing,146,false,false,false,0,0,false,false,90,20
+acd08c8907c3d1fe,Building Materials & Architectural Glass,CN-export,2026-12-09T08:18:58.106Z,ok,200,1466,false,,,,not_found,missing,1780,false,false,false,0,0,false,false,148,114
+d4ca4dddd8352e4a,Building Materials & Architectural Glass,CN-export,2026-12-09T08:18:59.628Z,ok,200,684,true,partial_disallow,partial_disallow,partial_disallow,network_error,missing,10,true,false,false,0,0,false,false,4,0
+5392f2d1ba84c3bb,Building Materials & Architectural Glass,CN-export,2026-12-09T08:19:01.147Z,ok,200,779,true,allowed,allowed,allowed,valid_xml,missing,1525,false,false,false,0,0,false,false,168,58
+ac87991d42a8b48a,Building Materials & Architectural Glass,CN-export,2026-12-09T08:19:03.102Z,ok,200,808,true,partial_disallow,partial_disallow,partial_disallow,valid_xml,missing,505,false,false,false,0,0,false,false,105,4
+868e7c0426106fad,Building Materials & Architectural Glass,CN-export,2026-12-09T08:19:04.517Z,http_5xx,500,231,true,allowed,allowed,allowed,valid_xml,,,,,,,,,,,
+ffd152d989fb2a76,Building Materials & Architectural Glass,CN-export,2026-12-09T08:19:04.646Z,http_4xx,404,429,true,allowed,allowed,allowed,valid_xml,,,,,,,,,,,
+7fe3e399c7263208,Building Materials & Architectural Glass,CN-export,2026-12-09T08:19:05.606Z,ok,200,1241,true,allowed,allowed,allowed,valid_xml,self,253,false,false,true,2,0,true,false,127,4
+14c6a587dcb79024,Building Materials & Architectural Glass,CN-export,2026-12-09T08:19:06.238Z,ok,200,287,true,partial_disallow,partial_disallow,partial_disallow,not_found,missing,159,false,false,false,0,0,false,false,87,7
+c0f2dd2cf55ab566,Building Materials & Architectural Glass,CN-export,2026-12-09T08:19:06.779Z,ok,200,190,true,allowed,allowed,allowed,valid_xml,self,566,false,false,true,0,0,false,false,70,4
+b319f5cd97c06a69,Building Materials & Architectural Glass,CN-export,2026-12-09T08:19:08.195Z,ok,200,652,true,allowed,allowed,allowed,valid_xml,self,6989,false,false,true,2,0,true,false,226,11
+c4e27193078613c0,Building Materials & Architectural Glass,CN-export,2026-12-09T08:19:09.304Z,ok,200,636,true,partial_disallow,partial_disallow,partial_disallow,valid_xml,self,655,false,false,true,0,0,false,false,92,7
+45590b683bfd5d6d,Building Materials & Architectural Glass,CN-export,2026-12-09T08:19:12.420Z,network_error,,10499,false,,,,timeout,,,,,,,,,,,
+871e33d5c3d73f22,Building Materials & Architectural Glass,Global-ref,2026-12-09T08:19:12.546Z,http_4xx,403,503,true,allowed,allowed,allowed,valid_xml,,,,,,,,,,,
+d8cd7608a1b0b927,Building Materials & Architectural Glass,Global-ref,2026-12-09T08:19:13.119Z,ok,200,1167,true,partial_disallow,partial_disallow,partial_disallow,not_found,missing,453,false,false,true,0,0,false,false,141,16
+14376582d8368d25,Building Materials & Architectural Glass,Global-ref,2026-12-09T08:19:16.716Z,http_4xx,403,159,true,partial_disallow,partial_disallow,partial_disallow,non_xml_or_error,,,,,,,,,,,
+bebac432d5d85abb,Building Materials & Architectural Glass,Global-ref,2026-12-09T08:19:17.097Z,ok,200,2768,true,allowed,allowed,allowed,not_found,self,1121,false,false,true,0,0,false,false,220,21
+cbb1ee6d6390a2fb,Building Materials & Architectural Glass,Global-ref,2026-12-09T08:19:19.000Z,ok,200,267,true,allowed,allowed,allowed,valid_xml,self,925,false,false,false,1,0,false,false,143,7
+80fb980dadb8a246,Building Materials & Architectural Glass,Global-ref,2026-12-09T08:19:22.886Z,ok,200,1730,true,partial_disallow,partial_disallow,partial_disallow,valid_xml,self,528,false,false,true,1,0,true,false,107,0
+189b744a1609a602,Building Materials & Architectural Glass,Global-ref,2026-12-09T08:19:23.197Z,ok,200,716,true,partial_disallow,partial_disallow,partial_disallow,valid_xml,self,685,false,false,false,1,0,true,false,144,2
+de12e92d24d59a4e,Building Materials & Architectural Glass,Global-ref,2026-12-09T08:19:28.170Z,ok,200,504,true,allowed,allowed,allowed,valid_xml,self,1531,false,false,false,1,0,true,false,149,2
+f70aa45250b143f0,Building Materials & Architectural Glass,Global-ref,2026-12-09T08:19:28.419Z,http_4xx,403,941,false,,,,non_xml_or_error,,,,,,,,,,,
+e04183c670f88377,Building Materials & Architectural Glass,Global-ref,2026-12-09T08:19:31.291Z,ok,200,554,true,partial_disallow,partial_disallow,partial_disallow,valid_xml,self,1037,false,false,false,0,0,false,false,117,1
+e3e205a0aaf4cf3d,Building Materials & Architectural Glass,Global-ref,2026-12-09T08:19:32.829Z,ok,200,379,true,partial_disallow,allowed,partial_disallow,valid_xml,different_path,589,false,false,true,1,0,true,false,179,2
+3f0ec1f8a14f9be3,Building Materials & Architectural Glass,Global-ref,2026-12-09T08:19:34.798Z,ok,200,2352,false,,,,non_xml_or_error,self,785,false,false,true,1,0,true,false,85,2
+6ee8b5791b437160,Building Materials & Architectural Glass,Global-ref,2026-12-09T08:19:35.454Z,ok,200,837,true,partial_disallow,partial_disallow,partial_disallow,valid_xml,self,1020,false,false,true,4,0,true,false,117,1
+95083f1c581afbc3,Packaging & Medical Consumables,CN-export,2026-12-09T08:19:42.266Z,ok,200,595,false,,,,valid_xml,self,1847,false,false,true,2,0,true,false,533,65
+dc5d64646a6bfb8f,Packaging & Medical Consumables,CN-export,2026-12-09T08:19:42.621Z,ok,200,1072,true,partial_disallow,partial_disallow,partial_disallow,valid_xml,self,1660,false,false,false,0,0,false,false,174,9
+d6c7307ae068c04d,Packaging & Medical Consumables,CN-export,2026-12-09T08:19:45.677Z,ok,200,571,true,allowed,allowed,allowed,valid_xml,self,1458,false,false,true,2,0,true,false,294,60
+54682255d46fdc3c,Packaging & Medical Consumables,CN-export,2026-12-09T08:19:46.568Z,http_4xx,403,177,false,,,,valid_xml,,,,,,,,,,,
+8fe0286e154404fb,Packaging & Medical Consumables,CN-export,2026-12-09T08:19:47.071Z,ok,200,704,true,partial_disallow,partial_disallow,partial_disallow,valid_xml,missing,454,false,false,false,0,0,false,false,110,7
+bdb0c9b98f1e21f1,Packaging & Medical Consumables,CN-export,2026-12-09T08:19:48.581Z,ok,200,1677,false,,,,not_found,missing,546,false,false,false,0,0,false,false,129,8
+c5f226d23de6e418,Packaging & Medical Consumables,CN-export,2026-12-09T08:19:48.967Z,network_error,,100,false,,,,network_error,,,,,,,,,,,
+15c464da0102be1e,Packaging & Medical Consumables,CN-export,2026-12-09T08:19:50.487Z,ok,200,557,true,partial_disallow,partial_disallow,partial_disallow,non_xml_or_error,missing,551,false,false,false,0,0,false,false,153,4
+d4a4feab6ac93459,Packaging & Medical Consumables,CN-export,2026-12-09T08:19:51.004Z,network_error,,1818,false,,,,network_error,,,,,,,,,,,
+5e862a9725aa06f6,Packaging & Medical Consumables,CN-export,2026-12-09T08:19:52.943Z,ok,200,1016,true,partial_disallow,partial_disallow,partial_disallow,valid_xml,self,758,false,false,true,1,0,true,false,88,4
+0b4447b0217eb4b8,Packaging & Medical Consumables,CN-export,2026-12-09T08:19:53.431Z,ok,200,348,false,,,,valid_xml,missing,4,true,true,false,1,0,true,false,0,0
+905ffa27d06e9b1d,Packaging & Medical Consumables,CN-export,2026-12-09T08:19:55.748Z,ok,200,71,true,partial_disallow,partial_disallow,partial_disallow,valid_xml,missing,399,false,false,false,1,0,true,false,64,28
+90a6cf6db790fbb7,Packaging & Medical Consumables,CN-export,2026-12-09T08:19:57.145Z,ok,200,550,false,,,,non_xml_or_error,missing,72,true,false,false,0,0,false,false,23,0
+5edc3a0564a389e6,Packaging & Medical Consumables,Global-ref,2026-12-09T08:19:57.814Z,ok,200,942,true,allowed,allowed,allowed,valid_xml,self,1104,false,false,true,0,0,false,false,190,16
+ec5dbd7dad319451,Packaging & Medical Consumables,Global-ref,2026-12-09T08:19:57.998Z,http_4xx,403,169,false,,,,non_xml_or_error,,,,,,,,,,,
+2484b1097d28465e,Packaging & Medical Consumables,Global-ref,2026-12-09T08:20:00.442Z,ok,200,354,false,,,,valid_xml,self,1270,false,false,true,0,0,false,false,245,7
+3e0bba17a2f4ee6a,Packaging & Medical Consumables,Global-ref,2026-12-09T08:20:00.616Z,http_4xx,403,158,true,allowed,allowed,allowed,non_xml_or_error,,,,,,,,,,,
+c168bfdec9dc3d53,Packaging & Medical Consumables,Global-ref,2026-12-09T08:20:03.404Z,ok,200,514,true,allowed,partial_disallow,allowed,valid_xml,self,743,false,false,true,1,0,true,false,166,0
+806f97c1134d3fae,Packaging & Medical Consumables,Global-ref,2026-12-09T08:20:04.288Z,network_error,,448,false,,,,network_error,,,,,,,,,,,
+57fb5b1e4a85b037,Packaging & Medical Consumables,Global-ref,2026-12-09T08:20:04.387Z,ok,200,400,true,partial_disallow,partial_disallow,partial_disallow,valid_xml,self,2835,false,false,true,2,0,true,false,297,5
+f9fb0fafe393c723,Packaging & Medical Consumables,Global-ref,2026-12-09T08:20:06.129Z,ok,200,1374,true,allowed,allowed,allowed,valid_xml,self,1413,false,false,true,1,0,true,false,260,0
+b59ce7aa6b921ad2,Packaging & Medical Consumables,Global-ref,2026-12-09T08:20:06.923Z,ok,200,1846,true,partial_disallow,partial_disallow,partial_disallow,valid_xml,self,1563,false,false,true,0,0,false,false,200,0
+d3d05e6c0d1578e0,Packaging & Medical Consumables,Global-ref,2026-12-09T08:20:07.120Z,ok,200,1717,true,partial_disallow,partial_disallow,partial_disallow,valid_xml,self,958,false,false,true,2,0,true,false,56,18
+1e73e8dcfe62d208,Packaging & Medical Consumables,Global-ref,2026-12-09T08:20:10.881Z,ok,200,1171,true,allowed,allowed,allowed,valid_xml,self,1865,false,false,false,2,0,true,false,405,4
+d7843c74432bd2b6,Packaging & Medical Consumables,Global-ref,2026-12-09T08:20:11.435Z,ok,200,2688,true,allowed,allowed,allowed,valid_xml,different_host,911,false,false,true,1,0,false,false,156,0
+c2804117e43e6178,Packaging & Medical Consumables,Global-ref,2026-12-09T08:20:11.918Z,ok,200,1489,true,allowed,allowed,allowed,valid_xml,self,1541,false,false,true,4,0,true,false,269,38
+3505a3bb1a3906fc,EV / Solar / Energy Hardware,CN-export,2026-12-09T08:20:14.773Z,ok,200,466,true,partial_disallow,partial_disallow,partial_disallow,valid_xml,self,1397,false,false,false,0,0,false,false,168,6
+e5b8379c8f001877,EV / Solar / Energy Hardware,CN-export,2026-12-09T08:20:16.160Z,ok,200,172,false,,,,not_found,self,613,false,false,false,1,0,true,false,233,32
+22a85e8bd92fbde8,EV / Solar / Energy Hardware,CN-export,2026-12-09T08:20:16.660Z,ok,200,31,true,partial_disallow,partial_disallow,partial_disallow,valid_xml,missing,4,true,false,false,0,0,false,false,0,0
+e609642addbcb18e,EV / Solar / Energy Hardware,CN-export,2026-12-09T08:20:17.293Z,http_4xx,406,93,true,partial_disallow,partial_disallow,partial_disallow,valid_xml,,,,,,,,,,,
+04db4abed5adc240,EV / Solar / Energy Hardware,CN-export,2026-12-09T08:20:17.605Z,ok,200,261,true,partial_disallow,partial_disallow,partial_disallow,valid_xml,self,453,false,false,false,1,0,true,false,33,7
+52172f979593baca,EV / Solar / Energy Hardware,CN-export,2026-12-09T08:20:18.965Z,network_error,,45,false,,,,network_error,,,,,,,,,,,
+9c755bc491b8dc17,EV / Solar / Energy Hardware,CN-export,2026-12-09T08:20:18.991Z,http_4xx,403,180,false,,,,non_xml_or_error,,,,,,,,,,,
+05414e87467d69e0,EV / Solar / Energy Hardware,CN-export,2026-12-09T08:20:20.014Z,ok,200,1171,false,,,,non_xml_or_error,self,1023,false,false,true,1,0,true,false,136,0
+c6cef4e5e01fdced,EV / Solar / Energy Hardware,CN-export,2026-12-09T08:20:20.361Z,ok,200,286,true,allowed,allowed,allowed,valid_xml,missing,596,false,false,false,0,0,false,false,270,44
+a13bc3a5a9c40aaa,EV / Solar / Energy Hardware,CN-export,2026-12-09T08:20:20.620Z,ok,200,291,false,,,,valid_xml,missing,472,false,false,true,0,0,false,false,119,20
+c8eef146dd7902ed,EV / Solar / Energy Hardware,CN-export,2026-12-09T08:20:22.743Z,ok,200,503,true,partial_disallow,partial_disallow,partial_disallow,valid_xml,missing,1031,false,false,true,0,0,false,false,149,22
+4aad82f7f6c6a033,EV / Solar / Energy Hardware,CN-export,2026-12-09T08:20:23.162Z,http_4xx,403,197,false,,,,non_xml_or_error,,,,,,,,,,,
+bafa8c215a0da630,EV / Solar / Energy Hardware,CN-export,2026-12-09T08:20:25.258Z,ok,200,545,true,partial_disallow,partial_disallow,partial_disallow,valid_xml,missing,419,false,false,false,0,0,false,false,103,32
+d4379cb9daadf5e6,EV / Solar / Energy Hardware,CN-export,2026-12-09T08:20:25.589Z,ok,200,310,true,allowed,allowed,allowed,valid_xml,missing,224,false,false,false,0,0,false,false,13,4
+407a7a0d6a9f90ca,EV / Solar / Energy Hardware,CN-export,2026-12-09T08:20:26.858Z,ok,200,703,true,allowed,allowed,allowed,valid_xml,missing,473,false,false,false,0,0,false,false,174,6
+851ddc4c980b6e1b,EV / Solar / Energy Hardware,CN-export,2026-12-09T08:20:27.740Z,ok,200,373,true,partial_disallow,partial_disallow,partial_disallow,valid_xml,self,93,true,false,false,0,0,false,false,31,0
+dcdebd691efb8856,EV / Solar / Energy Hardware,CN-export,2026-12-09T08:20:27.879Z,ok,200,221,true,allowed,allowed,allowed,valid_xml,missing,34,true,true,true,0,0,false,false,12,3
+2cbbd1fe1eed8dc6,EV / Solar / Energy Hardware,CN-export,2026-12-09T08:20:29.525Z,ok,200,1595,true,allowed,allowed,allowed,valid_xml,missing,992,false,false,false,0,0,false,false,24,0
+091f1031b638805c,EV / Solar / Energy Hardware,CN-export,2026-12-09T08:20:30.118Z,ok,200,801,true,allowed,allowed,allowed,timeout,missing,735,false,false,false,0,0,false,false,158,6
+384cd1d433a97e16,EV / Solar / Energy Hardware,Global-ref,2026-12-09T08:20:30.499Z,ok,200,1076,true,allowed,allowed,allowed,valid_xml,self,945,false,false,true,0,0,false,false,188,16
+8c90fadfee5454f1,EV / Solar / Energy Hardware,Global-ref,2026-12-09T08:20:33.293Z,http_4xx,403,695,false,,,,non_xml_or_error,,,,,,,,,,,
+2d4ca72dc2d8572d,EV / Solar / Energy Hardware,Global-ref,2026-12-09T08:20:35.524Z,ok,200,2040,true,partial_disallow,partial_disallow,partial_disallow,valid_xml,self,1907,false,false,true,0,0,false,false,222,0
+8abf79cd264cea6a,EV / Solar / Energy Hardware,Global-ref,2026-12-09T08:20:36.626Z,ok,200,545,true,partial_disallow,partial_disallow,partial_disallow,valid_xml,self,495,false,false,true,0,0,false,false,44,0
+262cfe8f1736325d,EV / Solar / Energy Hardware,Global-ref,2026-12-09T08:20:40.464Z,ok,200,1873,true,partial_disallow,partial_disallow,partial_disallow,valid_xml,missing,424,false,false,false,0,0,false,false,56,0
+e34e8c56aac55100,EV / Solar / Energy Hardware,Global-ref,2026-12-09T08:20:40.506Z,ok,200,306,true,allowed,allowed,allowed,valid_xml,self,790,false,false,true,1,0,true,false,98,2
+87a6aa9f4a962bee,EV / Solar / Energy Hardware,Global-ref,2026-12-09T08:20:41.035Z,ok,200,1112,true,partial_disallow,partial_disallow,partial_disallow,valid_xml,self,3046,false,false,true,1,0,true,false,214,0

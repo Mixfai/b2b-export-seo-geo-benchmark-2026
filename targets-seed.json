@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "dataset_name": "b2b-export-seo-geo-benchmark-2026-seed",
+  "note": "Initial 10-site public smoke-test seed spanning 5 B2B export manufacturing verticals. Expand to 100-200 verified public export domains (20-40 per vertical) before freezing the official 2026 release.",
+  "verticals": [
+    "Industrial Machinery & CNC",
+    "Building Materials & Architectural Glass",
+    "Electronic Components & PCB/EMS",
+    "Packaging & Medical Consumables",
+    "EV / Solar / Energy Hardware"
+  ],
+  "targets": [
+    { "url": "https://www.jlcpcb.com/", "vertical": "Electronic Components & PCB/EMS", "region": "CN-export" },
+    { "url": "https://www.pcbway.com/", "vertical": "Electronic Components & PCB/EMS", "region": "CN-export" },
+    { "url": "https://www.seeedstudio.com/", "vertical": "Electronic Components & PCB/EMS", "region": "CN-export" },
+    { "url": "https://www.xometry.com/", "vertical": "Industrial Machinery & CNC", "region": "Global-ref" },
+    { "url": "https://www.protolabs.com/", "vertical": "Industrial Machinery & CNC", "region": "Global-ref" },
+    { "url": "https://www.sanyglobal.com/", "vertical": "Industrial Machinery & CNC", "region": "CN-export" },
+    { "url": "https://www.fuyaogroup.com/", "vertical": "Building Materials & Architectural Glass", "region": "CN-export" },
+    { "url": "https://www.longi.com/en/", "vertical": "EV / Solar / Energy Hardware", "region": "CN-export" },
+    { "url": "https://www.jinkosolar.com/en", "vertical": "EV / Solar / Energy Hardware", "region": "CN-export" },
+    { "url": "https://www.mindray.com/en", "vertical": "Packaging & Medical Consumables", "region": "CN-export" }
+  ]
+}

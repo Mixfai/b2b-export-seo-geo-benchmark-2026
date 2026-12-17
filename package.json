@@ -1,0 +1,14 @@
+{
+  "name": "b2b-export-seo-geo-benchmark-2026",
+  "version": "1.0.0",
+  "description": "Deterministic B2B export website SEO & GEO readiness audit harness and anonymized 130-site dataset (2026).",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test audit-runner.test.mjs",
+    "aggregate": "node aggregate.mjs --input ./data/public-anonymized-dataset.json --out ./reproduced"
+  }
+}

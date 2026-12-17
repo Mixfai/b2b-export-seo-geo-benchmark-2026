@@ -1,0 +1,142 @@
+{
+  "total_attempted": 130,
+  "total_ok": 102,
+  "fetch_status_counts": {
+    "ok": 102,
+    "http_4xx": 16,
+    "timeout": 2,
+    "network_error": 9,
+    "http_5xx": 1
+  },
+  "metrics": {
+    "fetch_ok": {
+      "numerator": 102,
+      "denominator": 130,
+      "pct": 78.5
+    },
+    "robots_txt_present": {
+      "numerator": 97,
+      "denominator": 130,
+      "pct": 74.6
+    },
+    "oai_searchbot_allowed": {
+      "numerator": 97,
+      "denominator": 97,
+      "pct": 100
+    },
+    "gptbot_blocked_root": {
+      "numerator": 1,
+      "denominator": 97,
+      "pct": 1
+    },
+    "perplexitybot_allowed": {
+      "numerator": 96,
+      "denominator": 97,
+      "pct": 99
+    },
+    "valid_xml_sitemap": {
+      "numerator": 86,
+      "denominator": 130,
+      "pct": 66.2
+    },
+    "indexable_no_noindex": {
+      "numerator": 102,
+      "denominator": 102,
+      "pct": 100
+    },
+    "self_canonical": {
+      "numerator": 64,
+      "denominator": 102,
+      "pct": 62.7
+    },
+    "canonical_missing_or_conflict": {
+      "numerator": 34,
+      "denominator": 102,
+      "pct": 33.3
+    },
+    "thin_initial_html_under_120_words": {
+      "numerator": 9,
+      "denominator": 102,
+      "pct": 8.8
+    },
+    "js_shell_risk": {
+      "numerator": 3,
+      "denominator": 102,
+      "pct": 2.9
+    },
+    "hreflang_present": {
+      "numerator": 49,
+      "denominator": 102,
+      "pct": 48
+    },
+    "hreflang_with_self_and_xdefault": {
+      "numerator": 28,
+      "denominator": 49,
+      "pct": 57.1
+    },
+    "valid_jsonld_present": {
+      "numerator": 48,
+      "denominator": 102,
+      "pct": 47.1
+    },
+    "invalid_jsonld_parse_errors": {
+      "numerator": 0,
+      "denominator": 102,
+      "pct": 0
+    },
+    "supported_schema_present": {
+      "numerator": 45,
+      "denominator": 102,
+      "pct": 44.1
+    },
+    "deprecated_faq_or_howto_schema": {
+      "numerator": 3,
+      "denominator": 102,
+      "pct": 2.9
+    },
+    "median_ttfb_ms": 649,
+    "median_raw_word_count": 952
+  },
+  "by_vertical": {
+    "Building Materials & Architectural Glass": {
+      "attempted": 26,
+      "ok": 20,
+      "self_canonical_pct": 60,
+      "thin_html_pct": 5,
+      "valid_jsonld_pct": 45,
+      "valid_sitemap_pct": 65.4
+    },
+    "EV / Solar / Energy Hardware": {
+      "attempted": 26,
+      "ok": 21,
+      "self_canonical_pct": 47.6,
+      "thin_html_pct": 14.3,
+      "valid_jsonld_pct": 23.8,
+      "valid_sitemap_pct": 73.1
+    },
+    "Electronic Components & PCB/EMS": {
+      "attempted": 26,
+      "ok": 22,
+      "self_canonical_pct": 72.7,
+      "thin_html_pct": 9.1,
+      "valid_jsonld_pct": 54.5,
+      "valid_sitemap_pct": 65.4
+    },
+    "Industrial Machinery & CNC": {
+      "attempted": 26,
+      "ok": 19,
+      "self_canonical_pct": 68.4,
+      "thin_html_pct": 5.3,
+      "valid_jsonld_pct": 52.6,
+      "valid_sitemap_pct": 57.7
+    },
+    "Packaging & Medical Consumables": {
+      "attempted": 26,
+      "ok": 20,
+      "self_canonical_pct": 65,
+      "thin_html_pct": 10,
+      "valid_jsonld_pct": 60,
+      "valid_sitemap_pct": 69.2
+    }
+  }
+}
